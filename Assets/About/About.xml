@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>DeepResourcesDev</name>
+	<author>Sl4vP0weR</author>
+	<packageId>Sl4vP0weR.DeepResourcesDev</packageId>
+	<url>https://github.com/SlavRim/DeepResourcesDev</url>
+	<supportedVersions>
+		<li>1.3</li>
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<description><![CDATA[<b>DeepResourcesDev</b> adds developer-mode debug actions to create and change the underground resources that deep drills mine. Enable dev mode, open the debug menu and pick the <b>Deep resources</b> tab.
+
+• <b>Create deposit</b>: pick a resource, then click the map to place a lump sized like the game's own world generation.
+• <b>Set cell resource / amount</b>: put a resource in a single cell, or set how much a cell holds.
+• <b>Change cell amount</b>: add to or subtract from the amount in a cell.
+• <b>Remove cell resource / deposit / all on map</b>: delete one cell, a whole connected deposit, or every deep resource on the map.
+• <b>Toggle resource overlay</b>: show where deep resources are, without a deep scanner.]]></description>
+</ModMetaData>

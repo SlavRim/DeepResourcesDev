@@ -1,0 +1,9 @@
+<Project Sdk="SlavRim.ModSdk">
+
+	<PropertyGroup>
+		<ModName>DeepResourcesDev</ModName>
+		<RootNamespace>DeepResourcesDev</RootNamespace>
+		<PackageId>Sl4vP0weR.DeepResourcesDev</PackageId>
+	</PropertyGroup>
+
+</Project>
